@@ -1,0 +1,9 @@
+{
+  "evaluation/key.jsonl": "847a6b492d797b0e7f5701cd9a6ca935aecb12b4cc834d485b4de5442e6d0d28",
+  "evaluation/prompts.jsonl": "ef72052587b67c405f28a7c8353b8f9b92c4c05c1a7711d5f6d624b6d1cd8308",
+  "reproduction/evidence/blind-values.jsonl": "4557ca90d1a7e9c0742611c08785729e863a1fe5feee880f43d4008167016af3",
+  "reproduction/panel/families.psv": "37a9cd105c6cdd61817501bfafb4f9a8808c050576a34b3a725c1b40aa36cbdd",
+  "reproduction/training/final/fit/decisions.tsv": "dd1e78b392963fc43499fa2bbe579bcfffc34bbdabb3222547ff0d46aac1c40a",
+  "reproduction/training/final/numbers/evidence_keys.txt": "0f88cd9a18d06e2d05700406a68e2c8aeab0a08b01cc7d45a99d201ca6f2c0d4",
+  "reproduction/training/final/numbers/families.txt": "77e9155a2f3be7b133d8c651a5699b3476d592361c1224c2516867cb54522a0a"
+}

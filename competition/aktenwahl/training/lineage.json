@@ -1,0 +1,77 @@
+{
+  "base": {
+    "model": "unsloth/gpt-oss-20b-BF16",
+    "revision": "5a6fe4c0c1a86147cb9dc1bb99486e61d12a3c9e",
+    "tokenizer_sha256": "0614fe83cadab421296e664e1f48f4261fa8fef6e03e63bb75c20f38e37d07d3"
+  },
+  "candidates": {
+    "137": {
+      "adapter_config_sha256": "a518c6768709682b7cb2f924151c30e735137d57985e8e50a6a2758c1336d2d9",
+      "adapter_sha256": "6ba141e4153d2a6677a56cd12f1c532a8ad4c00685c61f573f869dba6ee28ec7",
+      "epochs": 2,
+      "parent_sha256": "35c4b9b94680c0760705469c8694e13bcfbf87e7176f2f6283bb93a98f9af2aa",
+      "rows": 216,
+      "source_commit": "37fee13fca39a47b7ee4d3b357ec468f66b514ff",
+      "steps": 54,
+      "tokenized_train_sha256": "ad3ee3e26481098ef3302d45e871895f86fc8b05e19a6731066c6ddd3fc63cc6",
+      "train_sha256": "934da28a8b89e8fe679f2ec9f1764976adf204debdd870ec69a2ce2abea7ba26"
+    },
+    "42": {
+      "adapter_config_sha256": "b9b49fbdbc1201f179a3103ba4c199809c4b61405c2e89af3352eb7ddc8e4570",
+      "adapter_sha256": "ee9a6b8b5aee5b5293c0c7faf853d38e58b6d1ba445d10d0f60833a858e81f0f",
+      "epochs": 2,
+      "parent_sha256": "35c4b9b94680c0760705469c8694e13bcfbf87e7176f2f6283bb93a98f9af2aa",
+      "rows": 216,
+      "source_commit": "37fee13fca39a47b7ee4d3b357ec468f66b514ff",
+      "steps": 54,
+      "tokenized_train_sha256": "6615567e685b60907e9fee54b609a9262303072801677e93b17a456dc9f2866e",
+      "train_sha256": "8e70ccefa792f992b4579fc09ef6741e98e72ba4df4ecdc5ec2252f71c066e85"
+    }
+  },
+  "parent": {
+    "adapter_config_sha256": "a518c6768709682b7cb2f924151c30e735137d57985e8e50a6a2758c1336d2d9",
+    "adapter_sha256": "35c4b9b94680c0760705469c8694e13bcfbf87e7176f2f6283bb93a98f9af2aa",
+    "native": {
+      "halo/configs/sft.py": "b06c4b82dbcd033f8273b04a3bc7bd70d13519b5371e93d19a951a79a642f58e",
+      "halo/data/chat_render.py": "cbb07839cdd37433d968610f8a0002da6c550f1769e8cfacbb81ff056d5e1512",
+      "halo/data/collators/padded.py": "1a602afce1ab2a2f30417e7904bd613a4655004d9c3068b90aa88dc4c4e46487",
+      "halo/data/pipeline/text_rows.py": "4364b3a9831402be93b5e704e439f0f155ce4449f474f1a2f57a28fa98f6d4d0",
+      "halo/data/sources/loading.py": "0d23fbbf85df3a27b3f0f3c70d66e823e6d0bf00227ad4bdc313162922cc94dd",
+      "halo/model_loading/parallel/model_source.py": "8278fecd79d3183618bc429b917c364460e400e1db9e251395366e75db024c35",
+      "halo/rewards/graders/matching.py": "dfb4d88f96bcca22aeac528f691daaf49ce4b5082c080a09bae7d33eca485191",
+      "halo/trainers/sft.py": "7ed286c85304030d88849371c101042e5d98865bfc8d412dac9b11c1ce8f7cc6",
+      "halo/trainers/sft_rules.py": "806026cc1580ccd6a607d906f755702fa195d8fa80ca75d39c4f0574dee43b1e",
+      "scripts/training/sft.py": "22b192b0451d3c5f1e7ab726921b18398146df791138309a5cb014b233a57ec6"
+    },
+    "native_stats": {
+      "counterfactual_pairs": 256,
+      "counterfactual_rows": 512,
+      "effective_batch": 8,
+      "epochs": 1,
+      "input_tokens_per_epoch": 2978569,
+      "max_input_tokens": 1013,
+      "mixed_sha256": "6e3e7ad18b24a201a1fdf13082e6526d096ce4ac713b6b942d2b05f2e0eb024a",
+      "original_rows": 3072,
+      "prior_supervised_tokens": 0,
+      "shuffle_seed": 20261208,
+      "steps": 448,
+      "supervised_per_epoch": 3584,
+      "tokenized_train_sha256": "1ce4206b7f380731dae472ef8f682007ab2a4fb38b7ead78cdd47869a6042d8c",
+      "train_rows": 3584
+    },
+    "source_commit": "56f573c36a86e99fe461e8f9389532f72fabe099",
+    "starts_from": "fresh public base PEFT initialization; no prior adapter or optimizer restore"
+  },
+  "reproduction_source_commit": "37fee13fca39a47b7ee4d3b357ec468f66b514ff",
+  "source_tree_equivalence": {
+    "historical_parent": {
+      "halo": "e1b592c61d1068e8e18900f7487f8a1e16b7e391",
+      "scripts/training/sft.py": "666fa7ef2c0e1e47946106fc3314c8fb9d469afd"
+    },
+    "public_replay": {
+      "halo": "e1b592c61d1068e8e18900f7487f8a1e16b7e391",
+      "scripts/training/sft.py": "666fa7ef2c0e1e47946106fc3314c8fb9d469afd"
+    }
+  },
+  "status": "LOCAL_PREPARATION_ONLY"
+}

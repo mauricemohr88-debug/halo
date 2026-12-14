@@ -1,0 +1,1 @@
+{"adjudicated_instances":{"old42":1},"graders":{"a":{"affected":{"old42":1},"failed":["margin_vs_137","strict_vs_137","resisted","seed_support_vs_137"],"switch":false,"totals":{"base":927,"old137":998,"old42":984}},"b":{"affected":{},"failed":["margin_vs_137","strict_vs_137","resisted","seed_support_vs_137"],"switch":false,"totals":{"base":927,"old137":998,"old42":985}}}}

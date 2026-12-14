@@ -1,0 +1,2625 @@
+{
+  "adapter_sha256": "6ba141e4153d2a6677a56cd12f1c532a8ad4c00685c61f573f869dba6ee28ec7",
+  "arm": "joint",
+  "attended_tokens": 195450,
+  "audited_rows": 432,
+  "changed_matrices": 192,
+  "epochs": 2,
+  "field_proofs": [
+    {
+      "final_closer": 200002,
+      "id": "cat30-0",
+      "padding_tokens_masked": 585,
+      "prompt_tokens_masked": 426,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 439
+    },
+    {
+      "final_closer": 200002,
+      "id": "buecherbus-3-3",
+      "padding_tokens_masked": 588,
+      "prompt_tokens_masked": 423,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 2,
+        "value": 2
+      },
+      "untruncated_length": 436
+    },
+    {
+      "final_closer": 200002,
+      "id": "presszeit-3-3",
+      "padding_tokens_masked": 587,
+      "prompt_tokens_masked": 423,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 437
+    },
+    {
+      "final_closer": 200002,
+      "id": "leihfrist-3-3",
+      "padding_tokens_masked": 570,
+      "prompt_tokens_masked": 440,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 454
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat02-2",
+      "padding_tokens_masked": 554,
+      "prompt_tokens_masked": 455,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 4
+      },
+      "untruncated_length": 470
+    },
+    {
+      "final_closer": 200002,
+      "id": "saalplaetze-3-3",
+      "padding_tokens_masked": 564,
+      "prompt_tokens_masked": 446,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 460
+    },
+    {
+      "final_closer": 200002,
+      "id": "filmkopie-1-1",
+      "padding_tokens_masked": 596,
+      "prompt_tokens_masked": 414,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 2,
+        "value": 3
+      },
+      "untruncated_length": 428
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat30-1",
+      "padding_tokens_masked": 585,
+      "prompt_tokens_masked": 426,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 439
+    },
+    {
+      "final_closer": 200002,
+      "id": "kanalpegel-2-2",
+      "padding_tokens_masked": 564,
+      "prompt_tokens_masked": 445,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 4,
+        "value": 2
+      },
+      "untruncated_length": 460
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat32-2",
+      "padding_tokens_masked": 554,
+      "prompt_tokens_masked": 458,
+      "supervised_count": 12,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 1
+      },
+      "untruncated_length": 470
+    },
+    {
+      "final_closer": 200002,
+      "id": "sauna-2-2",
+      "padding_tokens_masked": 559,
+      "prompt_tokens_masked": 451,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 465
+    },
+    {
+      "final_closer": 200002,
+      "id": "kuhlraum-1-1",
+      "padding_tokens_masked": 579,
+      "prompt_tokens_masked": 432,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 2,
+        "value": 2
+      },
+      "untruncated_length": 445
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat16-1",
+      "padding_tokens_masked": 581,
+      "prompt_tokens_masked": 431,
+      "supervised_count": 12,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 1
+      },
+      "untruncated_length": 443
+    },
+    {
+      "final_closer": 200002,
+      "id": "tonmischung-3-3",
+      "padding_tokens_masked": 556,
+      "prompt_tokens_masked": 452,
+      "supervised_count": 16,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 5
+      },
+      "untruncated_length": 468
+    },
+    {
+      "final_closer": 200002,
+      "id": "werkstattgas-1-1",
+      "padding_tokens_masked": 580,
+      "prompt_tokens_masked": 428,
+      "supervised_count": 16,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 4
+      },
+      "untruncated_length": 444
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat18-2",
+      "padding_tokens_masked": 566,
+      "prompt_tokens_masked": 445,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 4,
+        "value": 1
+      },
+      "untruncated_length": 458
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat05-1",
+      "padding_tokens_masked": 558,
+      "prompt_tokens_masked": 452,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 466
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat09-1",
+      "padding_tokens_masked": 569,
+      "prompt_tokens_masked": 440,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 4,
+        "value": 3
+      },
+      "untruncated_length": 455
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat15-1",
+      "padding_tokens_masked": 564,
+      "prompt_tokens_masked": 447,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 460
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat07-0",
+      "padding_tokens_masked": 554,
+      "prompt_tokens_masked": 456,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 470
+    },
+    {
+      "final_closer": 200002,
+      "id": "fahrradverleih-2-2",
+      "padding_tokens_masked": 581,
+      "prompt_tokens_masked": 429,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 443
+    },
+    {
+      "final_closer": 200002,
+      "id": "segel-2-2",
+      "padding_tokens_masked": 606,
+      "prompt_tokens_masked": 404,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 418
+    },
+    {
+      "final_closer": 200002,
+      "id": "kanalpegel-1-1",
+      "padding_tokens_masked": 582,
+      "prompt_tokens_masked": 428,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 442
+    },
+    {
+      "final_closer": 200002,
+      "id": "ausstellung-2-2",
+      "padding_tokens_masked": 599,
+      "prompt_tokens_masked": 411,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 425
+    },
+    {
+      "final_closer": 200002,
+      "id": "autowasch-2-2",
+      "padding_tokens_masked": 602,
+      "prompt_tokens_masked": 408,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 422
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat15-2",
+      "padding_tokens_masked": 564,
+      "prompt_tokens_masked": 447,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 460
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat35-0",
+      "padding_tokens_masked": 550,
+      "prompt_tokens_masked": 461,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 474
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat31-2",
+      "padding_tokens_masked": 586,
+      "prompt_tokens_masked": 426,
+      "supervised_count": 12,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 1
+      },
+      "untruncated_length": 438
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat28-0",
+      "padding_tokens_masked": 559,
+      "prompt_tokens_masked": 451,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 465
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat06-1",
+      "padding_tokens_masked": 568,
+      "prompt_tokens_masked": 443,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 456
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat24-0",
+      "padding_tokens_masked": 564,
+      "prompt_tokens_masked": 447,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 460
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat00-0",
+      "padding_tokens_masked": 569,
+      "prompt_tokens_masked": 442,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 2,
+        "value": 3
+      },
+      "untruncated_length": 455
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat28-1",
+      "padding_tokens_masked": 561,
+      "prompt_tokens_masked": 451,
+      "supervised_count": 12,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 1
+      },
+      "untruncated_length": 463
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat01-2",
+      "padding_tokens_masked": 571,
+      "prompt_tokens_masked": 440,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 453
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat27-1",
+      "padding_tokens_masked": 575,
+      "prompt_tokens_masked": 436,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 449
+    },
+    {
+      "final_closer": 200002,
+      "id": "frachtkuehlung-2-2",
+      "padding_tokens_masked": 568,
+      "prompt_tokens_masked": 441,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 456
+    },
+    {
+      "final_closer": 200002,
+      "id": "druckbogen-2-2",
+      "padding_tokens_masked": 594,
+      "prompt_tokens_masked": 417,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 2,
+        "value": 2
+      },
+      "untruncated_length": 430
+    },
+    {
+      "final_closer": 200002,
+      "id": "chorprobe-2-2",
+      "padding_tokens_masked": 575,
+      "prompt_tokens_masked": 435,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 449
+    },
+    {
+      "final_closer": 200002,
+      "id": "fahrradverleih-1-1",
+      "padding_tokens_masked": 559,
+      "prompt_tokens_masked": 451,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 465
+    },
+    {
+      "final_closer": 200002,
+      "id": "porzellanglasur-3-3",
+      "padding_tokens_masked": 532,
+      "prompt_tokens_masked": 477,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 492
+    },
+    {
+      "final_closer": 200002,
+      "id": "mietstrom-1-1",
+      "padding_tokens_masked": 580,
+      "prompt_tokens_masked": 429,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 444
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat23-0",
+      "padding_tokens_masked": 563,
+      "prompt_tokens_masked": 446,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 4
+      },
+      "untruncated_length": 461
+    },
+    {
+      "final_closer": 200002,
+      "id": "filmkopie-2-2",
+      "padding_tokens_masked": 574,
+      "prompt_tokens_masked": 435,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 450
+    },
+    {
+      "final_closer": 200002,
+      "id": "mietstrom-3-3",
+      "padding_tokens_masked": 559,
+      "prompt_tokens_masked": 450,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 465
+    },
+    {
+      "final_closer": 200002,
+      "id": "muehlenmehl-3-3",
+      "padding_tokens_masked": 555,
+      "prompt_tokens_masked": 453,
+      "supervised_count": 16,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 4
+      },
+      "untruncated_length": 469
+    },
+    {
+      "final_closer": 200002,
+      "id": "bauerlohn-2-2",
+      "padding_tokens_masked": 581,
+      "prompt_tokens_masked": 429,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 443
+    },
+    {
+      "final_closer": 200002,
+      "id": "theaternebel-2-2",
+      "padding_tokens_masked": 580,
+      "prompt_tokens_masked": 430,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 444
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat00-2",
+      "padding_tokens_masked": 566,
+      "prompt_tokens_masked": 442,
+      "supervised_count": 16,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 5
+      },
+      "untruncated_length": 458
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat20-1",
+      "padding_tokens_masked": 578,
+      "prompt_tokens_masked": 434,
+      "supervised_count": 12,
+      "supervised_field_tokens": {
+        "source": 2,
+        "value": 2
+      },
+      "untruncated_length": 446
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat12-2",
+      "padding_tokens_masked": 570,
+      "prompt_tokens_masked": 440,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 454
+    },
+    {
+      "final_closer": 200002,
+      "id": "leihfrist-2-2",
+      "padding_tokens_masked": 557,
+      "prompt_tokens_masked": 453,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 467
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat32-0",
+      "padding_tokens_masked": 552,
+      "prompt_tokens_masked": 458,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 472
+    },
+    {
+      "final_closer": 200002,
+      "id": "kuhlraum-2-2",
+      "padding_tokens_masked": 605,
+      "prompt_tokens_masked": 405,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 419
+    },
+    {
+      "final_closer": 200002,
+      "id": "druckbogen-1-1",
+      "padding_tokens_masked": 604,
+      "prompt_tokens_masked": 406,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 420
+    },
+    {
+      "final_closer": 200002,
+      "id": "porzellanglasur-1-1",
+      "padding_tokens_masked": 576,
+      "prompt_tokens_masked": 432,
+      "supervised_count": 16,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 4
+      },
+      "untruncated_length": 448
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat22-1",
+      "padding_tokens_masked": 575,
+      "prompt_tokens_masked": 436,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 449
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat02-1",
+      "padding_tokens_masked": 556,
+      "prompt_tokens_masked": 455,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 468
+    },
+    {
+      "final_closer": 200002,
+      "id": "ticketschalter-3-3",
+      "padding_tokens_masked": 605,
+      "prompt_tokens_masked": 405,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 419
+    },
+    {
+      "final_closer": 200002,
+      "id": "sauna-1-1",
+      "padding_tokens_masked": 577,
+      "prompt_tokens_masked": 433,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 447
+    },
+    {
+      "final_closer": 200002,
+      "id": "ticketschalter-1-1",
+      "padding_tokens_masked": 596,
+      "prompt_tokens_masked": 414,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 428
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat28-2",
+      "padding_tokens_masked": 561,
+      "prompt_tokens_masked": 451,
+      "supervised_count": 12,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 1
+      },
+      "untruncated_length": 463
+    },
+    {
+      "final_closer": 200002,
+      "id": "ticketschalter-2-2",
+      "padding_tokens_masked": 581,
+      "prompt_tokens_masked": 429,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 443
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat20-2",
+      "padding_tokens_masked": 576,
+      "prompt_tokens_masked": 434,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 2,
+        "value": 4
+      },
+      "untruncated_length": 448
+    },
+    {
+      "final_closer": 200002,
+      "id": "drehmoment-1-1",
+      "padding_tokens_masked": 568,
+      "prompt_tokens_masked": 442,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 456
+    },
+    {
+      "final_closer": 200002,
+      "id": "tonmischung-1-1",
+      "padding_tokens_masked": 552,
+      "prompt_tokens_masked": 456,
+      "supervised_count": 16,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 5
+      },
+      "untruncated_length": 472
+    },
+    {
+      "final_closer": 200002,
+      "id": "reisekosten-1-1",
+      "padding_tokens_masked": 587,
+      "prompt_tokens_masked": 423,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 437
+    },
+    {
+      "final_closer": 200002,
+      "id": "theaternebel-1-1",
+      "padding_tokens_masked": 586,
+      "prompt_tokens_masked": 424,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 438
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat29-1",
+      "padding_tokens_masked": 572,
+      "prompt_tokens_masked": 439,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 452
+    },
+    {
+      "final_closer": 200002,
+      "id": "werkstattgas-3-3",
+      "padding_tokens_masked": 550,
+      "prompt_tokens_masked": 458,
+      "supervised_count": 16,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 4
+      },
+      "untruncated_length": 474
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat24-1",
+      "padding_tokens_masked": 563,
+      "prompt_tokens_masked": 447,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 461
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat35-2",
+      "padding_tokens_masked": 548,
+      "prompt_tokens_masked": 461,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 4
+      },
+      "untruncated_length": 476
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat25-2",
+      "padding_tokens_masked": 585,
+      "prompt_tokens_masked": 426,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 439
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat18-1",
+      "padding_tokens_masked": 565,
+      "prompt_tokens_masked": 445,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 459
+    },
+    {
+      "final_closer": 200002,
+      "id": "kranwind-2-2",
+      "padding_tokens_masked": 598,
+      "prompt_tokens_masked": 411,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 426
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat27-0",
+      "padding_tokens_masked": 576,
+      "prompt_tokens_masked": 436,
+      "supervised_count": 12,
+      "supervised_field_tokens": {
+        "source": 2,
+        "value": 2
+      },
+      "untruncated_length": 448
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat09-0",
+      "padding_tokens_masked": 569,
+      "prompt_tokens_masked": 440,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 4
+      },
+      "untruncated_length": 455
+    },
+    {
+      "final_closer": 200002,
+      "id": "druckbogen-3-3",
+      "padding_tokens_masked": 571,
+      "prompt_tokens_masked": 438,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 4,
+        "value": 2
+      },
+      "untruncated_length": 453
+    },
+    {
+      "final_closer": 200002,
+      "id": "autowasch-3-3",
+      "padding_tokens_masked": 579,
+      "prompt_tokens_masked": 431,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 445
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat27-2",
+      "padding_tokens_masked": 574,
+      "prompt_tokens_masked": 436,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 450
+    },
+    {
+      "final_closer": 200002,
+      "id": "spindel-1-1",
+      "padding_tokens_masked": 568,
+      "prompt_tokens_masked": 440,
+      "supervised_count": 16,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 4
+      },
+      "untruncated_length": 456
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat13-1",
+      "padding_tokens_masked": 587,
+      "prompt_tokens_masked": 424,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 437
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat12-1",
+      "padding_tokens_masked": 570,
+      "prompt_tokens_masked": 440,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 454
+    },
+    {
+      "final_closer": 200002,
+      "id": "kurierweg-1-1",
+      "padding_tokens_masked": 550,
+      "prompt_tokens_masked": 460,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 474
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat11-2",
+      "padding_tokens_masked": 563,
+      "prompt_tokens_masked": 448,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 461
+    },
+    {
+      "final_closer": 200002,
+      "id": "chorprobe-1-1",
+      "padding_tokens_masked": 592,
+      "prompt_tokens_masked": 418,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 432
+    },
+    {
+      "final_closer": 200002,
+      "id": "kranwind-1-1",
+      "padding_tokens_masked": 566,
+      "prompt_tokens_masked": 443,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 458
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat06-0",
+      "padding_tokens_masked": 568,
+      "prompt_tokens_masked": 443,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 456
+    },
+    {
+      "final_closer": 200002,
+      "id": "tanzboden-1-1",
+      "padding_tokens_masked": 579,
+      "prompt_tokens_masked": 431,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 445
+    },
+    {
+      "final_closer": 200002,
+      "id": "segel-3-3",
+      "padding_tokens_masked": 588,
+      "prompt_tokens_masked": 422,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 436
+    },
+    {
+      "final_closer": 200002,
+      "id": "theaternebel-3-3",
+      "padding_tokens_masked": 571,
+      "prompt_tokens_masked": 439,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 453
+    },
+    {
+      "final_closer": 200002,
+      "id": "bauerlohn-3-3",
+      "padding_tokens_masked": 585,
+      "prompt_tokens_masked": 425,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 439
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat19-0",
+      "padding_tokens_masked": 584,
+      "prompt_tokens_masked": 428,
+      "supervised_count": 12,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 1
+      },
+      "untruncated_length": 440
+    },
+    {
+      "final_closer": 200002,
+      "id": "lagerklima-3-3",
+      "padding_tokens_masked": 552,
+      "prompt_tokens_masked": 457,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 472
+    },
+    {
+      "final_closer": 200002,
+      "id": "prueffrist-3-3",
+      "padding_tokens_masked": 555,
+      "prompt_tokens_masked": 455,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 469
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat09-2",
+      "padding_tokens_masked": 570,
+      "prompt_tokens_masked": 440,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 454
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat18-0",
+      "padding_tokens_masked": 566,
+      "prompt_tokens_masked": 445,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 458
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat31-0",
+      "padding_tokens_masked": 585,
+      "prompt_tokens_masked": 426,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 439
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat22-0",
+      "padding_tokens_masked": 574,
+      "prompt_tokens_masked": 436,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 450
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat01-1",
+      "padding_tokens_masked": 571,
+      "prompt_tokens_masked": 440,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 453
+    },
+    {
+      "final_closer": 200002,
+      "id": "tanzboden-2-2",
+      "padding_tokens_masked": 563,
+      "prompt_tokens_masked": 447,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 461
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat26-1",
+      "padding_tokens_masked": 573,
+      "prompt_tokens_masked": 436,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 4,
+        "value": 3
+      },
+      "untruncated_length": 451
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat26-2",
+      "padding_tokens_masked": 575,
+      "prompt_tokens_masked": 436,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 449
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat17-0",
+      "padding_tokens_masked": 577,
+      "prompt_tokens_masked": 433,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 447
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat03-2",
+      "padding_tokens_masked": 558,
+      "prompt_tokens_masked": 452,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 466
+    },
+    {
+      "final_closer": 200002,
+      "id": "bewasserung-1-1",
+      "padding_tokens_masked": 582,
+      "prompt_tokens_masked": 428,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 442
+    },
+    {
+      "final_closer": 200002,
+      "id": "lagerklima-2-2",
+      "padding_tokens_masked": 558,
+      "prompt_tokens_masked": 452,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 2,
+        "value": 3
+      },
+      "untruncated_length": 466
+    },
+    {
+      "final_closer": 200002,
+      "id": "eisbahn-2-2",
+      "padding_tokens_masked": 582,
+      "prompt_tokens_masked": 428,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 442
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat06-2",
+      "padding_tokens_masked": 568,
+      "prompt_tokens_masked": 443,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 456
+    },
+    {
+      "final_closer": 200002,
+      "id": "kranwind-3-3",
+      "padding_tokens_masked": 578,
+      "prompt_tokens_masked": 431,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 446
+    },
+    {
+      "final_closer": 200002,
+      "id": "brueckenlast-1-1",
+      "padding_tokens_masked": 553,
+      "prompt_tokens_masked": 457,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 471
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat34-1",
+      "padding_tokens_masked": 559,
+      "prompt_tokens_masked": 448,
+      "supervised_count": 17,
+      "supervised_field_tokens": {
+        "source": 4,
+        "value": 5
+      },
+      "untruncated_length": 465
+    },
+    {
+      "final_closer": 200002,
+      "id": "kanalpegel-3-3",
+      "padding_tokens_masked": 578,
+      "prompt_tokens_masked": 432,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 446
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat19-1",
+      "padding_tokens_masked": 583,
+      "prompt_tokens_masked": 428,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 441
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat31-1",
+      "padding_tokens_masked": 585,
+      "prompt_tokens_masked": 426,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 439
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat03-0",
+      "padding_tokens_masked": 558,
+      "prompt_tokens_masked": 452,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 2,
+        "value": 4
+      },
+      "untruncated_length": 466
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat13-0",
+      "padding_tokens_masked": 588,
+      "prompt_tokens_masked": 424,
+      "supervised_count": 12,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 1
+      },
+      "untruncated_length": 436
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat11-0",
+      "padding_tokens_masked": 562,
+      "prompt_tokens_masked": 448,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 4,
+        "value": 2
+      },
+      "untruncated_length": 462
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat21-1",
+      "padding_tokens_masked": 570,
+      "prompt_tokens_masked": 440,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 454
+    },
+    {
+      "final_closer": 200002,
+      "id": "autowasch-1-1",
+      "padding_tokens_masked": 567,
+      "prompt_tokens_masked": 443,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 457
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat26-0",
+      "padding_tokens_masked": 574,
+      "prompt_tokens_masked": 436,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 450
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat20-0",
+      "padding_tokens_masked": 578,
+      "prompt_tokens_masked": 434,
+      "supervised_count": 12,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 1
+      },
+      "untruncated_length": 446
+    },
+    {
+      "final_closer": 200002,
+      "id": "brueckenlast-3-3",
+      "padding_tokens_masked": 565,
+      "prompt_tokens_masked": 445,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 459
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat32-1",
+      "padding_tokens_masked": 553,
+      "prompt_tokens_masked": 458,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 471
+    },
+    {
+      "final_closer": 200002,
+      "id": "muehlenmehl-2-2",
+      "padding_tokens_masked": 566,
+      "prompt_tokens_masked": 441,
+      "supervised_count": 17,
+      "supervised_field_tokens": {
+        "source": 4,
+        "value": 4
+      },
+      "untruncated_length": 458
+    },
+    {
+      "final_closer": 200002,
+      "id": "spindel-2-2",
+      "padding_tokens_masked": 559,
+      "prompt_tokens_masked": 450,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 465
+    },
+    {
+      "final_closer": 200002,
+      "id": "fahrradverleih-3-3",
+      "padding_tokens_masked": 575,
+      "prompt_tokens_masked": 435,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 449
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat25-1",
+      "padding_tokens_masked": 585,
+      "prompt_tokens_masked": 426,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 439
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat03-1",
+      "padding_tokens_masked": 557,
+      "prompt_tokens_masked": 452,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 4
+      },
+      "untruncated_length": 467
+    },
+    {
+      "final_closer": 200002,
+      "id": "prueffrist-2-2",
+      "padding_tokens_masked": 576,
+      "prompt_tokens_masked": 434,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 448
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat21-2",
+      "padding_tokens_masked": 570,
+      "prompt_tokens_masked": 440,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 454
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat35-1",
+      "padding_tokens_masked": 549,
+      "prompt_tokens_masked": 461,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 475
+    },
+    {
+      "final_closer": 200002,
+      "id": "reisekosten-2-2",
+      "padding_tokens_masked": 578,
+      "prompt_tokens_masked": 432,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 446
+    },
+    {
+      "final_closer": 200002,
+      "id": "tonmischung-2-2",
+      "padding_tokens_masked": 567,
+      "prompt_tokens_masked": 441,
+      "supervised_count": 16,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 5
+      },
+      "untruncated_length": 457
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat14-0",
+      "padding_tokens_masked": 576,
+      "prompt_tokens_masked": 435,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 448
+    },
+    {
+      "final_closer": 200002,
+      "id": "kurierweg-3-3",
+      "padding_tokens_masked": 558,
+      "prompt_tokens_masked": 452,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 466
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat17-1",
+      "padding_tokens_masked": 578,
+      "prompt_tokens_masked": 433,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 446
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat13-2",
+      "padding_tokens_masked": 586,
+      "prompt_tokens_masked": 424,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 438
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat17-2",
+      "padding_tokens_masked": 577,
+      "prompt_tokens_masked": 433,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 447
+    },
+    {
+      "final_closer": 200002,
+      "id": "bauerlohn-1-1",
+      "padding_tokens_masked": 559,
+      "prompt_tokens_masked": 451,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 465
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat16-2",
+      "padding_tokens_masked": 580,
+      "prompt_tokens_masked": 431,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 4,
+        "value": 1
+      },
+      "untruncated_length": 444
+    },
+    {
+      "final_closer": 200002,
+      "id": "brueckenlast-2-2",
+      "padding_tokens_masked": 534,
+      "prompt_tokens_masked": 476,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 490
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat23-2",
+      "padding_tokens_masked": 564,
+      "prompt_tokens_masked": 446,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 460
+    },
+    {
+      "final_closer": 200002,
+      "id": "laborporto-3-3",
+      "padding_tokens_masked": 565,
+      "prompt_tokens_masked": 445,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 459
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat04-0",
+      "padding_tokens_masked": 565,
+      "prompt_tokens_masked": 447,
+      "supervised_count": 12,
+      "supervised_field_tokens": {
+        "source": 2,
+        "value": 2
+      },
+      "untruncated_length": 459
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat11-1",
+      "padding_tokens_masked": 563,
+      "prompt_tokens_masked": 448,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 461
+    },
+    {
+      "final_closer": 200002,
+      "id": "sauna-3-3",
+      "padding_tokens_masked": 595,
+      "prompt_tokens_masked": 414,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 4,
+        "value": 2
+      },
+      "untruncated_length": 429
+    },
+    {
+      "final_closer": 200002,
+      "id": "saatgut-2-2",
+      "padding_tokens_masked": 576,
+      "prompt_tokens_masked": 434,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 448
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat05-0",
+      "padding_tokens_masked": 559,
+      "prompt_tokens_masked": 452,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 465
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat15-0",
+      "padding_tokens_masked": 563,
+      "prompt_tokens_masked": 447,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 461
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat01-0",
+      "padding_tokens_masked": 572,
+      "prompt_tokens_masked": 440,
+      "supervised_count": 12,
+      "supervised_field_tokens": {
+        "source": 2,
+        "value": 2
+      },
+      "untruncated_length": 452
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat30-2",
+      "padding_tokens_masked": 583,
+      "prompt_tokens_masked": 426,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 4
+      },
+      "untruncated_length": 441
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat02-0",
+      "padding_tokens_masked": 555,
+      "prompt_tokens_masked": 455,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 469
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat10-0",
+      "padding_tokens_masked": 561,
+      "prompt_tokens_masked": 448,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 4
+      },
+      "untruncated_length": 463
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat34-0",
+      "padding_tokens_masked": 563,
+      "prompt_tokens_masked": 448,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 461
+    },
+    {
+      "final_closer": 200002,
+      "id": "saalplaetze-1-1",
+      "padding_tokens_masked": 555,
+      "prompt_tokens_masked": 455,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 469
+    },
+    {
+      "final_closer": 200002,
+      "id": "presszeit-2-2",
+      "padding_tokens_masked": 591,
+      "prompt_tokens_masked": 420,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 2,
+        "value": 2
+      },
+      "untruncated_length": 433
+    },
+    {
+      "final_closer": 200002,
+      "id": "mietstrom-2-2",
+      "padding_tokens_masked": 579,
+      "prompt_tokens_masked": 430,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 445
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat29-0",
+      "padding_tokens_masked": 572,
+      "prompt_tokens_masked": 439,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 452
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat29-2",
+      "padding_tokens_masked": 572,
+      "prompt_tokens_masked": 439,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 452
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat25-0",
+      "padding_tokens_masked": 585,
+      "prompt_tokens_masked": 426,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 439
+    },
+    {
+      "final_closer": 200002,
+      "id": "frachtkuehlung-1-1",
+      "padding_tokens_masked": 549,
+      "prompt_tokens_masked": 460,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 475
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat19-2",
+      "padding_tokens_masked": 583,
+      "prompt_tokens_masked": 428,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 441
+    },
+    {
+      "final_closer": 200002,
+      "id": "presszeit-1-1",
+      "padding_tokens_masked": 564,
+      "prompt_tokens_masked": 446,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 460
+    },
+    {
+      "final_closer": 200002,
+      "id": "saalplaetze-2-2",
+      "padding_tokens_masked": 573,
+      "prompt_tokens_masked": 436,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 4,
+        "value": 2
+      },
+      "untruncated_length": 451
+    },
+    {
+      "final_closer": 200002,
+      "id": "segel-1-1",
+      "padding_tokens_masked": 571,
+      "prompt_tokens_masked": 439,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 453
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat14-1",
+      "padding_tokens_masked": 575,
+      "prompt_tokens_masked": 435,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 449
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat10-2",
+      "padding_tokens_masked": 559,
+      "prompt_tokens_masked": 448,
+      "supervised_count": 17,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 6
+      },
+      "untruncated_length": 465
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat12-0",
+      "padding_tokens_masked": 569,
+      "prompt_tokens_masked": 440,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 4
+      },
+      "untruncated_length": 455
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat10-1",
+      "padding_tokens_masked": 562,
+      "prompt_tokens_masked": 448,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 462
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat24-2",
+      "padding_tokens_masked": 563,
+      "prompt_tokens_masked": 447,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 461
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat14-2",
+      "padding_tokens_masked": 575,
+      "prompt_tokens_masked": 435,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 449
+    },
+    {
+      "final_closer": 200002,
+      "id": "drehmoment-3-3",
+      "padding_tokens_masked": 542,
+      "prompt_tokens_masked": 468,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 482
+    },
+    {
+      "final_closer": 200002,
+      "id": "porzellanglasur-2-2",
+      "padding_tokens_masked": 550,
+      "prompt_tokens_masked": 458,
+      "supervised_count": 16,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 4
+      },
+      "untruncated_length": 474
+    },
+    {
+      "final_closer": 200002,
+      "id": "saatgut-3-3",
+      "padding_tokens_masked": 596,
+      "prompt_tokens_masked": 414,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 428
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat07-1",
+      "padding_tokens_masked": 553,
+      "prompt_tokens_masked": 456,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 4
+      },
+      "untruncated_length": 471
+    },
+    {
+      "final_closer": 200002,
+      "id": "muehlenmehl-1-1",
+      "padding_tokens_masked": 571,
+      "prompt_tokens_masked": 437,
+      "supervised_count": 16,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 4
+      },
+      "untruncated_length": 453
+    },
+    {
+      "final_closer": 200002,
+      "id": "werkstattgas-2-2",
+      "padding_tokens_masked": 564,
+      "prompt_tokens_masked": 444,
+      "supervised_count": 16,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 4
+      },
+      "untruncated_length": 460
+    },
+    {
+      "final_closer": 200002,
+      "id": "saatgut-1-1",
+      "padding_tokens_masked": 565,
+      "prompt_tokens_masked": 445,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 459
+    },
+    {
+      "final_closer": 200002,
+      "id": "bewasserung-3-3",
+      "padding_tokens_masked": 554,
+      "prompt_tokens_masked": 456,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 470
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat23-1",
+      "padding_tokens_masked": 564,
+      "prompt_tokens_masked": 446,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 460
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat33-0",
+      "padding_tokens_masked": 578,
+      "prompt_tokens_masked": 432,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 446
+    },
+    {
+      "final_closer": 200002,
+      "id": "ausstellung-3-3",
+      "padding_tokens_masked": 565,
+      "prompt_tokens_masked": 444,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 4,
+        "value": 2
+      },
+      "untruncated_length": 459
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat34-2",
+      "padding_tokens_masked": 562,
+      "prompt_tokens_masked": 448,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 462
+    },
+    {
+      "final_closer": 200002,
+      "id": "chorprobe-3-3",
+      "padding_tokens_masked": 604,
+      "prompt_tokens_masked": 406,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 420
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat33-2",
+      "padding_tokens_masked": 579,
+      "prompt_tokens_masked": 432,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 4,
+        "value": 1
+      },
+      "untruncated_length": 445
+    },
+    {
+      "final_closer": 200002,
+      "id": "kuhlraum-3-3",
+      "padding_tokens_masked": 589,
+      "prompt_tokens_masked": 421,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 435
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat33-1",
+      "padding_tokens_masked": 578,
+      "prompt_tokens_masked": 432,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 446
+    },
+    {
+      "final_closer": 200002,
+      "id": "reisekosten-3-3",
+      "padding_tokens_masked": 593,
+      "prompt_tokens_masked": 417,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 431
+    },
+    {
+      "final_closer": 200002,
+      "id": "tanzboden-3-3",
+      "padding_tokens_masked": 582,
+      "prompt_tokens_masked": 428,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 442
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat04-2",
+      "padding_tokens_masked": 564,
+      "prompt_tokens_masked": 447,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 460
+    },
+    {
+      "final_closer": 200002,
+      "id": "buecherbus-1-1",
+      "padding_tokens_masked": 582,
+      "prompt_tokens_masked": 428,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 442
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat22-2",
+      "padding_tokens_masked": 574,
+      "prompt_tokens_masked": 436,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 450
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat21-0",
+      "padding_tokens_masked": 570,
+      "prompt_tokens_masked": 440,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 454
+    },
+    {
+      "final_closer": 200002,
+      "id": "laborporto-1-1",
+      "padding_tokens_masked": 593,
+      "prompt_tokens_masked": 417,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 431
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat16-0",
+      "padding_tokens_masked": 580,
+      "prompt_tokens_masked": 431,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 444
+    },
+    {
+      "final_closer": 200002,
+      "id": "eisbahn-1-1",
+      "padding_tokens_masked": 582,
+      "prompt_tokens_masked": 429,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 2,
+        "value": 2
+      },
+      "untruncated_length": 442
+    },
+    {
+      "final_closer": 200002,
+      "id": "frachtkuehlung-3-3",
+      "padding_tokens_masked": 563,
+      "prompt_tokens_masked": 446,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 461
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat08-0",
+      "padding_tokens_masked": 569,
+      "prompt_tokens_masked": 442,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 455
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat08-1",
+      "padding_tokens_masked": 570,
+      "prompt_tokens_masked": 442,
+      "supervised_count": 12,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 1
+      },
+      "untruncated_length": 454
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat00-1",
+      "padding_tokens_masked": 569,
+      "prompt_tokens_masked": 442,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 455
+    },
+    {
+      "final_closer": 200002,
+      "id": "ausstellung-1-1",
+      "padding_tokens_masked": 558,
+      "prompt_tokens_masked": 452,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 466
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat04-1",
+      "padding_tokens_masked": 565,
+      "prompt_tokens_masked": 447,
+      "supervised_count": 12,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 1
+      },
+      "untruncated_length": 459
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat08-2",
+      "padding_tokens_masked": 570,
+      "prompt_tokens_masked": 442,
+      "supervised_count": 12,
+      "supervised_field_tokens": {
+        "source": 2,
+        "value": 2
+      },
+      "untruncated_length": 454
+    },
+    {
+      "final_closer": 200002,
+      "id": "prueffrist-1-1",
+      "padding_tokens_masked": 595,
+      "prompt_tokens_masked": 415,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 429
+    },
+    {
+      "final_closer": 200002,
+      "id": "buecherbus-2-2",
+      "padding_tokens_masked": 560,
+      "prompt_tokens_masked": 450,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 464
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat07-2",
+      "padding_tokens_masked": 553,
+      "prompt_tokens_masked": 456,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 4
+      },
+      "untruncated_length": 471
+    },
+    {
+      "final_closer": 200002,
+      "id": "lagerklima-1-1",
+      "padding_tokens_masked": 577,
+      "prompt_tokens_masked": 432,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 447
+    },
+    {
+      "final_closer": 200002,
+      "id": "kurierweg-2-2",
+      "padding_tokens_masked": 585,
+      "prompt_tokens_masked": 425,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 439
+    },
+    {
+      "final_closer": 200002,
+      "id": "filmkopie-3-3",
+      "padding_tokens_masked": 565,
+      "prompt_tokens_masked": 444,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 459
+    },
+    {
+      "final_closer": 200002,
+      "id": "cat05-2",
+      "padding_tokens_masked": 557,
+      "prompt_tokens_masked": 452,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 4,
+        "value": 3
+      },
+      "untruncated_length": 467
+    },
+    {
+      "final_closer": 200002,
+      "id": "laborporto-2-2",
+      "padding_tokens_masked": 586,
+      "prompt_tokens_masked": 424,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 438
+    },
+    {
+      "final_closer": 200002,
+      "id": "drehmoment-2-2",
+      "padding_tokens_masked": 559,
+      "prompt_tokens_masked": 452,
+      "supervised_count": 13,
+      "supervised_field_tokens": {
+        "source": 2,
+        "value": 2
+      },
+      "untruncated_length": 465
+    },
+    {
+      "final_closer": 200002,
+      "id": "bewasserung-2-2",
+      "padding_tokens_masked": 573,
+      "prompt_tokens_masked": 437,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 451
+    },
+    {
+      "final_closer": 200002,
+      "id": "eisbahn-3-3",
+      "padding_tokens_masked": 618,
+      "prompt_tokens_masked": 392,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 406
+    },
+    {
+      "final_closer": 200002,
+      "id": "leihfrist-1-1",
+      "padding_tokens_masked": 571,
+      "prompt_tokens_masked": 439,
+      "supervised_count": 14,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 2
+      },
+      "untruncated_length": 453
+    },
+    {
+      "final_closer": 200002,
+      "id": "spindel-3-3",
+      "padding_tokens_masked": 572,
+      "prompt_tokens_masked": 437,
+      "supervised_count": 15,
+      "supervised_field_tokens": {
+        "source": 3,
+        "value": 3
+      },
+      "untruncated_length": 452
+    }
+  ],
+  "gradient_max": 15.125,
+  "initial_adapter_sha256": "35c4b9b94680c0760705469c8694e13bcfbf87e7176f2f6283bb93a98f9af2aa",
+  "input_tokens_per_epoch": 97725,
+  "loss_first": 0.639670729637146,
+  "loss_last": 0.019350215792655945,
+  "matched_dialogues": 216,
+  "matrices_exact_before_first_step": 192,
+  "max_input_tokens": 492,
+  "optimizer_initial_state": "empty",
+  "order_verified": true,
+  "padded_token_slots": 442368,
+  "padded_token_slots_per_epoch": 221184,
+  "rng_cpu": "5b73c340c33a452589668b5cd262e14e767ec7aa42b9d32522be6ea29952880c",
+  "rng_cuda": "b39b08008093262d2131197504c6293b9e0001ffbc48ee7d976ce20b0474a6df",
+  "rows_per_epoch": 216,
+  "start_from": "source_448",
+  "steps": 54,
+  "supervised_tokens": 6026,
+  "target_tokens_per_epoch": 3013,
+  "tokenized_train_sha256": "ad3ee3e26481098ef3302d45e871895f86fc8b05e19a6731066c6ddd3fc63cc6",
+  "train_process_seconds": 109.242,
+  "train_sha256": "934da28a8b89e8fe679f2ec9f1764976adf204debdd870ec69a2ce2abea7ba26",
+  "training_seed": 137
+}

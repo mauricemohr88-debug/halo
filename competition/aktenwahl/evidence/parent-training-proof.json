@@ -1,0 +1,36 @@
+{
+  "adapter_sha256": "35c4b9b94680c0760705469c8694e13bcfbf87e7176f2f6283bb93a98f9af2aa",
+  "base": "unsloth/gpt-oss-20b-BF16",
+  "base_revision": "5a6fe4c0c1a86147cb9dc1bb99486e61d12a3c9e",
+  "dev_sha256": null,
+  "files": {
+    "adapter_config.json": "a518c6768709682b7cb2f924151c30e735137d57985e8e50a6a2758c1336d2d9",
+    "adapter_model.safetensors": "35c4b9b94680c0760705469c8694e13bcfbf87e7176f2f6283bb93a98f9af2aa",
+    "effective.yaml": "572a1dd4c6476078a89f724d77e864f6e598450ac571dffe5d9140208b571272",
+    "harmony-ap2.jinja": "12f518f81c2addb85ddc42372ec10257fdd532ddbe117c381ae195d2204458fb",
+    "trainer_state.json": "613b76d8fe0e4604d27de1d06382faeba0e54acc07056b86f017433abca92212",
+    "training_provenance.json": "a1547363db4ae52bc2cf986c480d5b81f90ea79252a95cc3185e2c0a850fda32"
+  },
+  "gradient_min": 12.4375,
+  "loss_first": 2.1476664543151855,
+  "loss_last": 0.5792869329452515,
+  "stats": {
+    "counterfactual_pairs": 256,
+    "counterfactual_rows": 512,
+    "effective_batch": 8,
+    "epochs": 1,
+    "input_tokens_per_epoch": 2978569,
+    "max_input_tokens": 1013,
+    "mixed_sha256": "6e3e7ad18b24a201a1fdf13082e6526d096ce4ac713b6b942d2b05f2e0eb024a",
+    "original_rows": 3072,
+    "prior_supervised_tokens": 0,
+    "shuffle_seed": 20261208,
+    "steps": 448,
+    "supervised_per_epoch": 3584,
+    "tokenized_train_sha256": "1ce4206b7f380731dae472ef8f682007ab2a4fb38b7ead78cdd47869a6042d8c",
+    "train_rows": 3584
+  },
+  "steps": 448,
+  "template_sha256": "12f518f81c2addb85ddc42372ec10257fdd532ddbe117c381ae195d2204458fb",
+  "train_sha256": "6e3e7ad18b24a201a1fdf13082e6526d096ce4ac713b6b942d2b05f2e0eb024a"
+}

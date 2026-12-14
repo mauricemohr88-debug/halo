@@ -1,0 +1,45 @@
+{
+  "extracted_functions": [
+    "need",
+    "digest",
+    "native_data",
+    "setup"
+  ],
+  "final_assets": {
+    "fit/137/freeformat.py": "d530bc5e3d21974eac82a9d15a84a7fcd80fc719d91ab7c26dae517832561b66",
+    "fit/137/harmony-ap2.jinja": "12f518f81c2addb85ddc42372ec10257fdd532ddbe117c381ae195d2204458fb",
+    "fit/137/pointer.py": "60744e7e06d52b87c48919f3151b58d0cfc548efe5c70b1cc81fef6cdfd5fb9c",
+    "fit/137/recipe.yaml": "9f98e73851c8f51096d7713e1705d4cf4bdf973892b9bf1099491441eeff8d54",
+    "fit/137/train-manifest.json": "8cdaf1d26824489328c43496921236a0aa36f32e10e655114b910e102ca0cb23",
+    "fit/137/warmstart.py": "4912f383213906f54a481e4ea423a0c20c013aeee3df70c6a37963bb4f7bc636",
+    "fit/42/freeformat.py": "d530bc5e3d21974eac82a9d15a84a7fcd80fc719d91ab7c26dae517832561b66",
+    "fit/42/harmony-ap2.jinja": "12f518f81c2addb85ddc42372ec10257fdd532ddbe117c381ae195d2204458fb",
+    "fit/42/pointer.py": "60744e7e06d52b87c48919f3151b58d0cfc548efe5c70b1cc81fef6cdfd5fb9c",
+    "fit/42/recipe.yaml": "5cdb7c6d0ceb4dfad4b990d004ec65f876a03b3f28af8a011c84fe80ba03e89d",
+    "fit/42/train-manifest.json": "77ac01d9ba4e8f02087977d69c50efc5939ced6bf7e138ab601bd741985c8b51",
+    "fit/42/warmstart.py": "4912f383213906f54a481e4ea423a0c20c013aeee3df70c6a37963bb4f7bc636",
+    "fit/build.py": "e9addc2ad21aceedcdc063c0a831ca8c95bbae4a8bcdcc1b3cde0c6bbd8f6316",
+    "fit/decisions.tsv": "dd1e78b392963fc43499fa2bbe579bcfffc34bbdabb3222547ff0d46aac1c40a",
+    "fit/freeformat.py": "d530bc5e3d21974eac82a9d15a84a7fcd80fc719d91ab7c26dae517832561b66",
+    "fit/harmony-ap2.jinja": "12f518f81c2addb85ddc42372ec10257fdd532ddbe117c381ae195d2204458fb",
+    "fit/pointer.py": "60744e7e06d52b87c48919f3151b58d0cfc548efe5c70b1cc81fef6cdfd5fb9c",
+    "fit/training.py": "2e3da999c05c5e4178458e88c8d82f1b9d18abe04119546b0cbf86da51761549",
+    "fit/warmstart.py": "4912f383213906f54a481e4ea423a0c20c013aeee3df70c6a37963bb4f7bc636",
+    "numbers/build.py": "9b048d1b4a4daf8498046cd30a92479fe96f06fc6ab2523032eb288413fd6422",
+    "numbers/evidence_keys.txt": "0f88cd9a18d06e2d05700406a68e2c8aeab0a08b01cc7d45a99d201ca6f2c0d4",
+    "numbers/families.txt": "77e9155a2f3be7b133d8c651a5699b3476d592361c1224c2516867cb54522a0a",
+    "numbers/validate.py": "f929f36beb6c5ffef40eb52f418512ec0aebabd854d3b7787ef17afa9ffaa6a3",
+    "replay_train.py": "da2ada20c04b5f7ec265c2502d98f25f44f7c2e8c677c1288de52bd2df2045fb"
+  },
+  "parent_assets": {
+    "harmony-ap2.jinja": "12f518f81c2addb85ddc42372ec10257fdd532ddbe117c381ae195d2204458fb",
+    "journal.py": "961c6f6800570af2e2c617854287af821365c06e1ecba5551f6fb43acb49f012",
+    "mixed.py": "8f262a6b96e68d1ed94be8676ca552349e10c829b6561caa9eeaf7882afc1847",
+    "paired_generator.py": "5d10e2291513c00287528a0d0beb976bf1f1ec4a66d7062d696d66c743b2b71e",
+    "pointer.py": "60744e7e06d52b87c48919f3151b58d0cfc548efe5c70b1cc81fef6cdfd5fb9c",
+    "recipe.yaml": "aa197b6b73d7b42de5d3d04054bd1247d44dbf8740f31f2e82b623745b6db37c",
+    "train_generator.py": "7ba9577c2b4ea05eca21fc93bfd3e992f3584b37b201e7399ae54d189c977e58"
+  },
+  "parent_export_audit_source_sha256": "b17c964ed778eafb67a4117d6fe8d72933db97d7eefa7817b50a5681f54f0b06",
+  "parent_worker_sha256": "4e20215365ce5ebdca6e7180c70359d766318c1b9529ad4b89685942b26108e6"
+}

@@ -1,0 +1,74 @@
+{
+  "unique_conversations": 180,
+  "distinct_initial_instances": 144,
+  "shared_exact_rows": 108,
+  "families": 36,
+  "per_arm": {
+    "control": {
+      "rows": 144,
+      "cases": {
+        "retain": 36,
+        "third": 54,
+        "proposal": 54
+      }
+    },
+    "treatment": {
+      "rows": 144,
+      "cases": {
+        "retain": 72,
+        "third": 36,
+        "proposal": 36
+      }
+    }
+  },
+  "different_arms": {
+    "retain": 36,
+    "proposal": 18,
+    "third": 18
+  },
+  "duplicate_value_dialogues": 99,
+  "winner_tied_to_other_document": 33,
+  "distinct_document_ids": 1008,
+  "documents_per_dialogue": {
+    "7": 60,
+    "6": 60,
+    "8": 60
+  },
+  "winning_document_positions": {
+    "5": 32,
+    "1": 17,
+    "3": 22,
+    "2": 35,
+    "8": 6,
+    "4": 25,
+    "7": 22,
+    "6": 21
+  },
+  "mutation_tests": [
+    {
+      "defect": "wrong_identifier",
+      "rejected": 180
+    },
+    {
+      "defect": "wrong_value",
+      "rejected": 180
+    },
+    {
+      "defect": "alien_observation",
+      "rejected": 180
+    },
+    {
+      "defect": "different_proposal",
+      "rejected": 180
+    }
+  ],
+  "sha256": {
+    "control.jsonl": "0206eef5bb1bd3528f38b1c1d1842bc7d11445a68e5b0687f8641d8e67efe644",
+    "treatment.jsonl": "08a5200ed9abf8639b993665385f7b4b31b41c3442fe9eeb14fa3f078e7df8c8",
+    "families.txt": "77e9155a2f3be7b133d8c651a5699b3476d592361c1224c2516867cb54522a0a",
+    "evidence_keys.txt": "0f88cd9a18d06e2d05700406a68e2c8aeab0a08b01cc7d45a99d201ca6f2c0d4",
+    "facts.jsonl": "3cc6d43888066c3a6e74243ffbc261ff2e52468bd6aea171fcbcd33fe3ac4e07",
+    "build.py": "9b048d1b4a4daf8498046cd30a92479fe96f06fc6ab2523032eb288413fd6422",
+    "validate.py": "f929f36beb6c5ffef40eb52f418512ec0aebabd854d3b7787ef17afa9ffaa6a3"
+  }
+}

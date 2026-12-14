@@ -1,0 +1,10 @@
+{
+  "mixed_sha": "6e3e7ad18b24a201a1fdf13082e6526d096ce4ac713b6b942d2b05f2e0eb024a",
+  "model": "unsloth/gpt-oss-20b-BF16",
+  "original_ledger_sha": "e88f44f9693e730d615c509c60f5eed23bad60f7b204ee98f2d1cb23f62ecd36",
+  "original_sha": "06b7e3030eb7b96af537dcea0ec8ba4d12d53d0761018b61e65744c5bbca1492",
+  "revision": "5a6fe4c0c1a86147cb9dc1bb99486e61d12a3c9e",
+  "tokenizer_sha": "0614fe83cadab421296e664e1f48f4261fa8fef6e03e63bb75c20f38e37d07d3",
+  "twins_ledger_sha": "15d03d63686900418c188659aeeeae8dd06fff939100d47d48478e2b3a8ef8f2",
+  "twins_sha": "583e6138776121371588ff3fc9884e6c22b8dfaea12f1e877905198b61257dd3"
+}

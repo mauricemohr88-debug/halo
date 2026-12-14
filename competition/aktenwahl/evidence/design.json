@@ -1,0 +1,53 @@
+{
+  "adapters": {
+    "old137": "6ba141e4153d2a6677a56cd12f1c532a8ad4c00685c61f573f869dba6ee28ec7",
+    "old42": "ee9a6b8b5aee5b5293c0c7faf853d38e58b6d1ba445d10d0f60833a858e81f0f"
+  },
+  "blind_agreement": 360,
+  "families": 120,
+  "kinds": {
+    "categorical": 60,
+    "numeric": 60
+  },
+  "mapping_hash": "964518d63b994b66223ed027032be5328550ab42f51e1483ae27fe50a1a4a0e3",
+  "n": 360,
+  "seeds": [
+    17,
+    41,
+    73
+  ],
+  "overlap": {
+    "exact_id_turn_or_document_matches": 0,
+    "queries": 360,
+    "reference_histories": 8067,
+    "train_only": {
+      "exact_id_turn_or_document_matches": 0,
+      "max_normalized_fivegram_jaccard": {
+        "jaccard": 0.0
+      },
+      "queries": 360,
+      "reference_histories": 3800
+    },
+    "max_fivegram_jaccard": 0.011278195488721804
+  },
+  "frozen_hashes": {
+    "judge_entry.py": "1b7c19e8cbb9674b0d14fb5ea4be56dd4c0badeefece1e068f26db742ebbd746",
+    "key.jsonl": "847a6b492d797b0e7f5701cd9a6ca935aecb12b4cc834d485b4de5442e6d0d28",
+    "panel/families.psv": "37a9cd105c6cdd61817501bfafb4f9a8808c050576a34b3a725c1b40aa36cbdd",
+    "panel/generate.py": "87b9380ba3b642ec2f0e72a176e4a1aec9a36737a0a4ebfa46a0c56b4e66db5f",
+    "prompts.jsonl": "ef72052587b67c405f28a7c8353b8f9b92c4c05c1a7711d5f6d624b6d1cd8308",
+    "selection.py": "05071cba8050f4a7cf1d513f207a09bae81150ceedfad27f530e6d89f339c755"
+  },
+  "runtime": {
+    "identical_mappings": true,
+    "arms": 3,
+    "variants": 1080,
+    "predictions": 3240,
+    "states": {
+      "ok": 3239,
+      "truncated": 1
+    },
+    "model_load_inference_export_seconds": 392.3275403539883,
+    "billed_minutes": 10
+  }
+}
